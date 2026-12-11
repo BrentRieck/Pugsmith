@@ -1,0 +1,22 @@
+## Interface: 16001
+## Title: Pugsmith
+## Notes: Pick a dungeon, click Make group: invites the best fit for each open role from the Forever Group Finder.
+## Version: 1.5.0
+## IconTexture: Interface\Icons\INV_Misc_GroupLooking
+## AddonCompartmentFunc: Pugsmith_Window
+## Author: Ryan
+## SavedVariables: PugsmithDB
+## SavedVariablesPerCharacter: PugsmithCharDB
+
+Core\Init.lua
+Data\Classes.lua
+Logic\Score.lua
+Logic\Read.lua
+Core\Invites.lua
+Core\Auto.lua
+UI\Panel.lua
+UI\Rows.lua
+UI\Options.lua
+UI\Window.lua
+UI\Minimap.lua
+Core\Core.lua

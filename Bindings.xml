@@ -1,0 +1,11 @@
+<Bindings>
+	<Binding name="PUGSMITH_MAKE" header="PUGSMITH">
+		Pugsmith_Make();
+	</Binding>
+	<Binding name="PUGSMITH_WINDOW">
+		Pugsmith_Window();
+	</Binding>
+	<Binding name="PUGSMITH_FIND">
+		Pugsmith_FindAndInvite();
+	</Binding>
+</Bindings>
